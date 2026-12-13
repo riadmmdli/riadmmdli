@@ -1,1 +1,1 @@
-<p align="center"><img src="assets/last_night_of_the_year.gif" width="400" alt="last night of the year"></p>
+<p align="center"><img src="assets/lakeside.gif" width="480" alt="lakeside: summer, autumn and winter"></p>
